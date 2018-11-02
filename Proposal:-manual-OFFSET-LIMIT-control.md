@@ -21,3 +21,6 @@ Query:
     }
 }
 ```
+
+Thoughts:
+* Subfields that do JOINs cannot have their own offset/limit (not directly supported by SQL).
