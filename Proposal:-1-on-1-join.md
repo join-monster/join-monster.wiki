@@ -26,6 +26,7 @@ Related bug reports:
 * [1-to-1 Join #311](https://github.com/acarl005/join-monster/issues/311),
 * [Join field (instead of object) to schema #227](https://github.com/acarl005/join-monster/issues/227),
 * [Joining on scalars rather than objects #57](https://github.com/acarl005/join-monster/issues/57)
+* [How to include a data from a foreign column table? #198](https://github.com/acarl005/join-monster/issues/198)
 
 Related pull requests:
 * [feat: 1-to-1 join #338](https://github.com/acarl005/join-monster/pull/338)
