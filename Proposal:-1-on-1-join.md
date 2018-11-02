@@ -36,7 +36,7 @@ Thoughts on a solution
 2) What if we want multiple columns from the JOIN? How do we describe which field goes where? Do we make the AST processor smart and make it recognize that when two fields use the same join table and same join condition, it merges them into one final JOIN statement?
 
 # API proposal
-This proposal is incomplete.
+This proposal is incomplete. Based on the work in [PR#338](https://github.com/acarl005/join-monster/pull/338)
 
 Add these properties to each object type:
 * sqlForeignColumn: which column to fetch in the JOIN
