@@ -24,3 +24,9 @@ Query:
 
 Thoughts:
 * Subfields that do JOINs cannot have their own offset/limit (not directly supported by SQL).
+
+Related bug reports:
+* [MySQL Limit - Offset for pagination Support #354](https://github.com/acarl005/join-monster/issues/354)
+* [Allow limit without pagination on `sqlite3` or `mysql` #243](https://github.com/acarl005/join-monster/issues/243)
+* [Allow simple limit / offset pagination #247](https://github.com/acarl005/join-monster/issues/247)
+* [Feature request: Manual offset? #280](https://github.com/acarl005/join-monster/issues/280)
